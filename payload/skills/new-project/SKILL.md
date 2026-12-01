@@ -13,6 +13,8 @@ Announce every step: `▶ <agent> · <skill> · <what> — <why>`. Keep `.claude
 ## 1. Discovery — @pm
 Clarifying questions → PRD (problem, users, metrics, scope, non-goals) → MODULES.md with flag
 keys. Port via `/projects suggest-port`, confirmed with the owner.
+Invoices in Mexico (CFDI, nómina, pagos, carta porte)? Run the `cfdi-mx` intake now; its
+answers feed the architecture ADR.
 
 ## 2. Stories — @product-owner
 Epics → stories with Given/When/Then acceptance criteria; BACKLOG.md.

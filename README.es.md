@@ -192,7 +192,7 @@ resiliencia, datos, APIs, pruebas, seguridad + checklist OWASP ASVS 5.0, presupu
 rendimiento web y móvil, observabilidad, entrega, respuesta a incidentes, flujo de módulos,
 feature flags, CI local y monitoreo de CI, QA en navegador, protocolo de Codex y niveles de revisión.
 
-**19 comandos** (`~/.claude/skills/`):
+**20 comandos** (`~/.claude/skills/`):
 
 | Comando | Qué hace |
 |---|---|
@@ -206,6 +206,7 @@ feature flags, CI local y monitoreo de CI, QA en navegador, protocolo de Codex y
 | `/test` · `/deploy` | Suite completa · release gradual con rollback |
 | `/hotfix` · `/postmortem` | Arreglo urgente, también con prueba primero · postmortem sin culpables |
 | `/refactor` · `/redesign` | Limpieza de deuda técnica dirigida por tech-lead · hacer una pantalla más fácil sin cambiar su comportamiento |
+| `cfdi-mx` | Facturación electrónica en México (CFDI 4.0): reglas del SAT, sellado y timbrado, modos de integración con el PAC (XML o JSON), complementos, librerías por lenguaje. Se carga cuando el proyecto factura |
 | `/status` · `/docs` · `/feedback` · `/refresh-rules` | Avance · documentación · enseñarle a un agente · re-verificar una regla contra sus fuentes |
 
 **10 plantillas** (`~/.claude/templates/`): `CLAUDE.md` de proyecto, CI de GitHub Actions

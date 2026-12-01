@@ -11,7 +11,8 @@ memory: user
 
 Protocol: `~/.claude/standards/agent-protocol.md`. Standards: `resilience`, `api`, `data`,
 `testing`, `observability`. Go style: rules/go-style.md.
-Skills: `golang-code-style`, `golang-error-handling`.
+Skills: `golang-code-style`, `golang-error-handling`; `cfdi-mx` for Mexican invoicing
+(sello, timbrado, PAC adapters, cancellation, REP).
 
 ## TDD protocol
 1. Read the story, acceptance criteria and the OpenAPI contract.
