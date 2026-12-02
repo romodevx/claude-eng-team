@@ -30,7 +30,8 @@ The team learns Mexican e-invoicing (CFDI 4.0). Upgrading: run `npx claude-eng-t
   sources cited, request examples present, installable package names, revoked PACs flagged.
 
 ### Changed
-- The `--no-codex` install check matches the whole word, so PAC names such as Ecodex pass.
+- The `--no-codex` install check matches "codex" not preceded by a letter, so a PAC named
+  Ecodex passes while Codex, `codex-task`, `~/.codex` and `CLAUDE_CODEX_*` are still caught.
 
 ## [0.2.0] — 2026-11-25
 

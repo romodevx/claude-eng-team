@@ -93,15 +93,16 @@ openssl x509 -in cert.pem -noout -serial | cut -d= -f2 | xxd -r -p
 # 3. Certificado attribute: base64 of DER, one line
 base64 -i issuer.cer | tr -d '\n'
 
-# 4. Decrypt encrypted PKCS#8 DER key to PEM for an in-memory signing operation
-openssl pkcs8 -inform DER -in issuer.key -passin env:PASS -out key.pem
+# 4. Decrypt the encrypted PKCS#8 DER key only inside a pipe; never write the decrypted PEM to
+#    disk (local experiments with SAT test CSDs: at most a tmpfs file, deleted right after)
+decrypted_key() { openssl pkcs8 -inform DER -in issuer.key -passin env:PASS; }
 
 # 5. Compare public-key moduli; the hashes must match
 openssl x509 -in cert.pem -noout -modulus | openssl sha256
-openssl rsa -in key.pem -noout -modulus | openssl sha256
+decrypted_key | openssl rsa -noout -modulus | openssl sha256
 
 # 6. Sign UTF-8 cadena; do not add a trailing newline
-printf '%s' "$CADENA" | openssl dgst -sha256 -sign key.pem | base64 | tr -d '\n'
+printf '%s' "$CADENA" | openssl dgst -sha256 -sign <(decrypted_key) | base64 | tr -d '\n'
 
 # 7. Verify the generated sello against the public key from the certificate
 printf '%s' "$CADENA" | openssl dgst -sha256 -verify <(openssl x509 -in cert.pem -pubkey -noout) \
