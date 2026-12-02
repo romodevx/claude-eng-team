@@ -233,6 +233,7 @@ nunca de una rama que cambia, y conserva la licencia de su autor.
 | context | ingeniería de contexto para agentes | 15 |
 | writing | quitar las marcas de texto generado por IA; modo conciso | 2 |
 | legal | revisión de cumplimiento, riesgo legal, avisos de privacidad para México | 3 |
+| billing-mx | facturación electrónica en México con el proveedor FiscalAPI (complementa la skill propia `cfdi-mx`) | 8 |
 
 ★ = se instalan por defecto. Elige con `--skills all`, `--skills none` o `--skills design,marketing`.
 La lista completa con autores, commits y licencias está en [CREDITS.md](CREDITS.md), o corre:
@@ -334,7 +335,8 @@ Este proyecto se apoya en el trabajo de otras personas. Gracias:
   ([skills](https://github.com/mattpocock/skills)), Siqi Chen ([humanizer](https://github.com/blader/humanizer)),
   Julius Brussee ([caveman](https://github.com/JuliusBrussee/caveman)), Uizze ([uizze](https://github.com/uizze/uizze)),
   Netresearch ([file-search-skill](https://github.com/netresearch/file-search-skill)) y arrobabeto vía
-  ThomasMoreAI ([legal-skills-open](https://github.com/ThomasMoreAI/legal-skills-open)).
+  ThomasMoreAI ([legal-skills-open](https://github.com/ThomasMoreAI/legal-skills-open)), FiscalAPI
+  ([fiscalapi-ai](https://github.com/FiscalAPI/fiscalapi-ai)).
 - **Herramientas que inspiraron el flujo:** [gstack](https://github.com/garrytan/gstack) de Garry Tan,
   [superpowers](https://github.com/obra/superpowers) de Jesse Vincent,
   [claude-mem](https://github.com/thedotmack/claude-mem) de Alex Newman, [Codex CLI](https://github.com/openai/codex)

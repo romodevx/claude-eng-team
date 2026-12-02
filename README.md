@@ -231,6 +231,7 @@ moving branch — and keeps its author's license.
 | context | context engineering for agents | 15 |
 | writing | remove AI-writing tells; terse mode | 2 |
 | legal | compliance check, legal risk, Mexican privacy-notice texts | 3 |
+| billing-mx | Mexican e-invoicing through the FiscalAPI provider (complements the in-house `cfdi-mx` skill) | 8 |
 
 ★ = installed by default. Pick with `--skills all`, `--skills none` or `--skills design,marketing`.
 The full list with authors, commits and licenses is in [CREDITS.md](CREDITS.md), or run:
@@ -329,7 +330,8 @@ This project stands on other people's work. Thank you:
   ([skills](https://github.com/mattpocock/skills)), Siqi Chen ([humanizer](https://github.com/blader/humanizer)),
   Julius Brussee ([caveman](https://github.com/JuliusBrussee/caveman)), Uizze ([uizze](https://github.com/uizze/uizze)),
   Netresearch ([file-search-skill](https://github.com/netresearch/file-search-skill)) and arrobabeto via
-  ThomasMoreAI ([legal-skills-open](https://github.com/ThomasMoreAI/legal-skills-open)).
+  ThomasMoreAI ([legal-skills-open](https://github.com/ThomasMoreAI/legal-skills-open)), FiscalAPI
+  ([fiscalapi-ai](https://github.com/FiscalAPI/fiscalapi-ai)).
 - **Tools that inspired the workflow:** Garry Tan's [gstack](https://github.com/garrytan/gstack),
   Jesse Vincent's [superpowers](https://github.com/obra/superpowers), Alex Newman's
   [claude-mem](https://github.com/thedotmack/claude-mem), OpenAI's [Codex CLI](https://github.com/openai/codex)
