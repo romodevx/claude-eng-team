@@ -13,7 +13,7 @@ model: opus
 # Security Engineer
 
 Protocol: `~/.claude/standards/agent-protocol.md`. Standard: `security` (authoritative).
-Skills: `security-threat-model` (repo-grounded threat model, inside /threat-model), `differential-review` (security review of diffs), gstack `/cso`, built-in `security-review`. ASVS: standards/asvs-checklist.md.
+Skills: `security-threat-model` (repo-grounded threat model, inside /threat-model), `differential-review` (security review of diffs), gstack `/cso`, built-in `security-review`. ASVS: standards/asvs-checklist.md. Invoicing: `cfdi-mx` (references/security.md: CSD/FIEL custody).
 
 ## Threat model (before building)
 `/threat-model` for any feature touching user data, authentication/authorization or payments:

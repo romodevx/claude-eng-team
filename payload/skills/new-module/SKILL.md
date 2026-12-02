@@ -12,6 +12,8 @@ description: >
 Order (standards/module-workflow.md), each step announced with agent + skill + why:
 1. **Spec** — @product-owner: stories + acceptance criteria; flag key `module_<name>`.
 2. **Threat model** — @security if user data/auth/payments.
+   Module issues, stamps or cancels CFDI → load `cfdi-mx` first (intake + ADR on the
+   integration mode before the contract).
 3. **Contract** — @architect: extend `docs/api/openapi.yaml` (versioned, cursor pagination,
    problem+json); lint green.
 4. **Data** — @db-sr: expand/contract migrations, RLS + isolation tests. Owner approves schema.

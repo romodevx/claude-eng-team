@@ -191,7 +191,7 @@ data, API, testing, security + OWASP ASVS 5.0 checklist, web and mobile performa
 observability, delivery, incident response, module workflow, feature flags, local CI and CI
 watching, browser QA, Codex protocol, review tiers.
 
-**19 commands** (`~/.claude/skills/`):
+**20 commands and skills** (`~/.claude/skills/`):
 
 | Command | What it does |
 |---|---|
@@ -205,6 +205,7 @@ watching, browser QA, Codex protocol, review tiers.
 | `/test` · `/deploy` | Full test suite · gradual release with rollback |
 | `/hotfix` · `/postmortem` | Urgent fix, still test-first · blameless postmortem |
 | `/refactor` · `/redesign` | Tech-debt cleanup led by tech-lead · make a screen easier to use without changing behavior |
+| `cfdi-mx` | Mexican e-invoicing (CFDI 4.0): SAT rules, sello and timbrado, PAC integration modes (XML or JSON), complementos, libraries per language. Loads when a project invoices |
 | `/status` · `/docs` · `/feedback` · `/refresh-rules` | Progress · documentation · teach an agent · re-verify a rule against its sources |
 
 **10 templates** (`~/.claude/templates/`): project `CLAUDE.md`, GitHub Actions CI tuned to
@@ -230,6 +231,7 @@ moving branch — and keeps its author's license.
 | context | context engineering for agents | 15 |
 | writing | remove AI-writing tells; terse mode | 2 |
 | legal | compliance check, legal risk, Mexican privacy-notice texts | 3 |
+| billing-mx | Mexican e-invoicing through the FiscalAPI provider (complements the in-house `cfdi-mx` skill) | 8 |
 
 ★ = installed by default. Pick with `--skills all`, `--skills none` or `--skills design,marketing`.
 The full list with authors, commits and licenses is in [CREDITS.md](CREDITS.md), or run:
@@ -328,7 +330,8 @@ This project stands on other people's work. Thank you:
   ([skills](https://github.com/mattpocock/skills)), Siqi Chen ([humanizer](https://github.com/blader/humanizer)),
   Julius Brussee ([caveman](https://github.com/JuliusBrussee/caveman)), Uizze ([uizze](https://github.com/uizze/uizze)),
   Netresearch ([file-search-skill](https://github.com/netresearch/file-search-skill)) and arrobabeto via
-  ThomasMoreAI ([legal-skills-open](https://github.com/ThomasMoreAI/legal-skills-open)).
+  ThomasMoreAI ([legal-skills-open](https://github.com/ThomasMoreAI/legal-skills-open)), FiscalAPI
+  ([fiscalapi-ai](https://github.com/FiscalAPI/fiscalapi-ai)).
 - **Tools that inspired the workflow:** Garry Tan's [gstack](https://github.com/garrytan/gstack),
   Jesse Vincent's [superpowers](https://github.com/obra/superpowers), Alex Newman's
   [claude-mem](https://github.com/thedotmack/claude-mem), OpenAI's [Codex CLI](https://github.com/openai/codex)
