@@ -78,6 +78,10 @@ To disable it for a session: `CLAUDE_CODEX_FALLBACK=off`.
 | `/hotfix` · `/postmortem` | Urgent fix · blameless postmortem |
 | `/status` · `/docs` · `/refactor` · `/feedback` | Progress · docs · tech debt · correct an agent |
 
+Mexican invoicing (CFDI) needs no command: say "we need to invoice" (factura, timbrado, nómina,
+pagos, carta porte) and the team loads the `cfdi-mx` skill, asks the intake questions and records
+the integration mode in an ADR.
+
 ## 5. The team
 product-owner · pm · scrum-master · project-manager · eng-manager · architect · tech-lead ·
 backend-sr (Go) · frontend-sr (React) · mobile-sr (React Native) · db-sr · devops-sr (SRE) ·

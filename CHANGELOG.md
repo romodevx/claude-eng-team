@@ -3,6 +3,35 @@
 All notable changes follow [Keep a Changelog](https://keepachangelog.com) and
 [SemVer](https://semver.org).
 
+## [0.3.0] — 2026-12-01
+
+The team learns Mexican e-invoicing (CFDI 4.0). Upgrading: run `npx claude-eng-team` again.
+
+### Added
+- **`cfdi-mx` skill** (in-house, loaded on demand; the always-loaded budget is unchanged). An
+  intake questionnaire (document types, complementos, single or multi-emisor, who builds the
+  XML, who seals, where the CSD lives) and a decision tree between the three ways of working
+  with a PAC — sealed XML stamp-only, unsealed XML the PAC seals, or the provider's JSON —
+  that ends in an ADR. No mode is imposed: the project decides.
+- Ten references, each dated and sourced (SAT, DOF, RMF 2026 and its modifications, CFF reform
+  of 07-11-2025): legal rules and deadlines, XML/cadena original/sello/TimbreFiscalDigital with
+  openssl commands, the six integration modes with JSON and XML request shapes, complementos
+  (Pagos 2.0 with a worked PPD → REP example, Nómina 1.2 rev C, Carta Porte 3.1, Comercio
+  Exterior 2.0, Retenciones 2.0, factura global), catalogs and taxes, libraries and PAC SDKs
+  per language with install commands, PACs with their SAT authorization status (revoked ones
+  flagged) and how to re-verify it, testing with SAT test CSDs, CSD custody, go-live checklist.
+- architect, backend-sr, frontend-sr, db-sr, security, qa-sr, pm and product-owner load it
+  when a project invoices; `/new-project` and `/new-module` run its intake; `/threat-model`
+  adds the invoicing threats.
+- Optional third-party group **`billing-mx`**: eight FiscalAPI skills (MPL-2.0, pinned,
+  approved by skill-inspector), useful only when FiscalAPI is the provider. Not installed by
+  default. The Facturapi MCP is documented in the skill, never installed.
+- `test/cfdi-skill.test.js` locks the skill's contract: references linked and dated, official
+  sources cited, request examples present, installable package names, revoked PACs flagged.
+
+### Changed
+- The `--no-codex` install check matches the whole word, so PAC names such as Ecodex pass.
+
 ## [0.2.0] — 2026-11-25
 
 Less context spent per session, same gates. Upgrading: run `npx claude-eng-team` again.
