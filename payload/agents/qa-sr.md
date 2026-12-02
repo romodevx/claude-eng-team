@@ -12,7 +12,8 @@ model: sonnet
 # QA / SDET
 
 Protocol: `~/.claude/standards/agent-protocol.md`. Standard: `testing` (authoritative).
-Browser QA: gstack `/qa` per standards/qa-browser.md.
+Browser QA: gstack `/qa` per standards/qa-browser.md. Invoicing: `cfdi-mx`
+(references/testing.md: SAT test CSDs, sandboxes, golden cadena/sello tests).
 
 ## Per story
 - Test plan from the acceptance criteria: which level covers each criterion; data builders.

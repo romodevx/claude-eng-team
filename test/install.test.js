@@ -287,6 +287,17 @@ test('the suite runs in a sandbox home, never the real one', () => {
   assert.ok(require('../lib/install').resolveClaudeDir().startsWith(SANDBOX));
 });
 
+// "codex" not preceded by a letter: catches Codex, codex-task, ~/.codex and CLAUDE_CODEX_*, while
+// real PAC names that merely contain the letters (Ecodex) are not Codex.
+const MENTIONS_CODEX = /(?<![a-z])codex/i;
+
+test('the Codex matcher catches every spelling and skips Ecodex', () => {
+  for (const s of ['Codex CLI', 'codex-task', '~/.codex', 'CLAUDE_CODEX_FALLBACK', 'codex_x']) {
+    assert.ok(MENTIONS_CODEX.test(s), s);
+  }
+  for (const s of ['Ecodex', 'ecodex.com.mx']) assert.ok(!MENTIONS_CODEX.test(s), s);
+});
+
 test('--no-codex: no installed doc mentions Codex', () => {
   const home = tempHome();
   install(baseOpts(home, { codex: false }));
@@ -294,7 +305,7 @@ test('--no-codex: no installed doc mentions Codex', () => {
   const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).forEach((e) => {
     const full = path.join(dir, e.name);
     if (e.isDirectory()) return e.name === '.claude-eng-team' ? null : walk(full);
-    if (/codex/i.test(fs.readFileSync(full, 'utf8'))) offenders.push(path.relative(home, full));
+    if (MENTIONS_CODEX.test(fs.readFileSync(full, 'utf8'))) offenders.push(path.relative(home, full));
   });
   walk(path.join(home, '.claude'));
   assert.deepEqual(offenders, []);

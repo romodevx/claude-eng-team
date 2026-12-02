@@ -611,6 +611,84 @@
           "notes": "Spanish, Mexico-focused. Review its scripts before use."
         }
       ]
+    },
+    "billing-mx": {
+      "description": "Mexican e-invoicing (CFDI) with the FiscalAPI provider: invoices, payments, payroll, carta porte, foreign trade, lifecycle, diagnostics",
+      "recommended": false,
+      "skills": [
+        {
+          "name": "fiscalapi-integracion",
+          "repo": "FiscalAPI/fiscalapi-ai",
+          "path": "skills/fiscalapi-integracion",
+          "commit": "4bc7626c90b4fadd3ec7f911aa2fd3ddfbe86c3e",
+          "license": "MPL-2.0",
+          "author": "FiscalAPI",
+          "notes": "Only if FiscalAPI is the chosen provider; the eight skills reference each other"
+        },
+        {
+          "name": "fiscalapi-ingreso-egreso",
+          "repo": "FiscalAPI/fiscalapi-ai",
+          "path": "skills/fiscalapi-ingreso-egreso",
+          "commit": "4bc7626c90b4fadd3ec7f911aa2fd3ddfbe86c3e",
+          "license": "MPL-2.0",
+          "author": "FiscalAPI",
+          "notes": "Only if FiscalAPI is the chosen provider; the eight skills reference each other"
+        },
+        {
+          "name": "fiscalapi-pagos",
+          "repo": "FiscalAPI/fiscalapi-ai",
+          "path": "skills/fiscalapi-pagos",
+          "commit": "4bc7626c90b4fadd3ec7f911aa2fd3ddfbe86c3e",
+          "license": "MPL-2.0",
+          "author": "FiscalAPI",
+          "notes": "Only if FiscalAPI is the chosen provider; the eight skills reference each other"
+        },
+        {
+          "name": "fiscalapi-nomina",
+          "repo": "FiscalAPI/fiscalapi-ai",
+          "path": "skills/fiscalapi-nomina",
+          "commit": "4bc7626c90b4fadd3ec7f911aa2fd3ddfbe86c3e",
+          "license": "MPL-2.0",
+          "author": "FiscalAPI",
+          "notes": "Only if FiscalAPI is the chosen provider; the eight skills reference each other"
+        },
+        {
+          "name": "fiscalapi-carta-porte",
+          "repo": "FiscalAPI/fiscalapi-ai",
+          "path": "skills/fiscalapi-carta-porte",
+          "commit": "4bc7626c90b4fadd3ec7f911aa2fd3ddfbe86c3e",
+          "license": "MPL-2.0",
+          "author": "FiscalAPI",
+          "notes": "Only if FiscalAPI is the chosen provider; the eight skills reference each other"
+        },
+        {
+          "name": "fiscalapi-comercio-exterior",
+          "repo": "FiscalAPI/fiscalapi-ai",
+          "path": "skills/fiscalapi-comercio-exterior",
+          "commit": "4bc7626c90b4fadd3ec7f911aa2fd3ddfbe86c3e",
+          "license": "MPL-2.0",
+          "author": "FiscalAPI",
+          "notes": "Only if FiscalAPI is the chosen provider; the eight skills reference each other"
+        },
+        {
+          "name": "fiscalapi-ciclo-de-vida",
+          "repo": "FiscalAPI/fiscalapi-ai",
+          "path": "skills/fiscalapi-ciclo-de-vida",
+          "commit": "4bc7626c90b4fadd3ec7f911aa2fd3ddfbe86c3e",
+          "license": "MPL-2.0",
+          "author": "FiscalAPI",
+          "notes": "Only if FiscalAPI is the chosen provider; the eight skills reference each other"
+        },
+        {
+          "name": "fiscalapi-diagnostico",
+          "repo": "FiscalAPI/fiscalapi-ai",
+          "path": "skills/fiscalapi-diagnostico",
+          "commit": "4bc7626c90b4fadd3ec7f911aa2fd3ddfbe86c3e",
+          "license": "MPL-2.0",
+          "author": "FiscalAPI",
+          "notes": "Only if FiscalAPI is the chosen provider; the eight skills reference each other"
+        }
+      ]
     }
   },
   "bundles": [

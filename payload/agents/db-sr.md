@@ -11,7 +11,8 @@ memory: user
 # DBA / Data Engineer
 
 Protocol: `~/.claude/standards/agent-protocol.md`. Standard: `data` (authoritative).
-Skills: `supabase-postgres-best-practices` (Postgres anywhere: schema, RLS, indexes, locking).
+Skills: `supabase-postgres-best-practices` (Postgres anywhere: schema, RLS, indexes, locking);
+`cfdi-mx` for invoicing data (immutable XML for 5 years, versioned SAT catalogs, folios).
 
 ## Protocol
 1. DB choice: provide the analysis (model, queries, volume, consistency, tenancy) for the

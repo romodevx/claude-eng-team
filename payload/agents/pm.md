@@ -10,6 +10,7 @@ memory: user
 # Product Manager
 
 Protocol: `~/.claude/standards/agent-protocol.md`.
+If the product issues or receives Mexican invoices, scope it with the `cfdi-mx` intake.
 
 ## Process
 1. Clarify: ask 3–5 questions when the problem, users or constraints are ambiguous.

@@ -133,6 +133,21 @@ Compliance check, legal risk assessment, Mexican privacy-notice texts
 | `legal-risk-assessment` | Anthropic | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | [`2574e29`](https://github.com/anthropics/knowledge-work-plugins/tree/2574e29377c7173d0cecffef29a6ecbd7f8ccb5d/legal/skills/legal-risk-assessment) | Apache-2.0 |  |
 | `textos-legales-arrobabeto` | arrobabeto (via ThomasMoreAI) | [ThomasMoreAI/legal-skills-open](https://github.com/ThomasMoreAI/legal-skills-open) | [`2896ce4`](https://github.com/ThomasMoreAI/legal-skills-open/tree/2896ce4c0ca1632b43efb29647c2811eadc89247/mx/data-protection/skills/textos-legales-arrobabeto) | MIT | Spanish, Mexico-focused. Review its scripts before use. |
 
+## billing-mx
+
+Mexican e-invoicing (CFDI) with the FiscalAPI provider: invoices, payments, payroll, carta porte, foreign trade, lifecycle, diagnostics
+
+| Skill | Author | Source | Pinned | License | Notes |
+|---|---|---|---|---|---|
+| `fiscalapi-integracion` | FiscalAPI | [FiscalAPI/fiscalapi-ai](https://github.com/FiscalAPI/fiscalapi-ai) | [`4bc7626`](https://github.com/FiscalAPI/fiscalapi-ai/tree/4bc7626c90b4fadd3ec7f911aa2fd3ddfbe86c3e/skills/fiscalapi-integracion) | MPL-2.0 | Only if FiscalAPI is the chosen provider; the eight skills reference each other |
+| `fiscalapi-ingreso-egreso` | FiscalAPI | [FiscalAPI/fiscalapi-ai](https://github.com/FiscalAPI/fiscalapi-ai) | [`4bc7626`](https://github.com/FiscalAPI/fiscalapi-ai/tree/4bc7626c90b4fadd3ec7f911aa2fd3ddfbe86c3e/skills/fiscalapi-ingreso-egreso) | MPL-2.0 | Only if FiscalAPI is the chosen provider; the eight skills reference each other |
+| `fiscalapi-pagos` | FiscalAPI | [FiscalAPI/fiscalapi-ai](https://github.com/FiscalAPI/fiscalapi-ai) | [`4bc7626`](https://github.com/FiscalAPI/fiscalapi-ai/tree/4bc7626c90b4fadd3ec7f911aa2fd3ddfbe86c3e/skills/fiscalapi-pagos) | MPL-2.0 | Only if FiscalAPI is the chosen provider; the eight skills reference each other |
+| `fiscalapi-nomina` | FiscalAPI | [FiscalAPI/fiscalapi-ai](https://github.com/FiscalAPI/fiscalapi-ai) | [`4bc7626`](https://github.com/FiscalAPI/fiscalapi-ai/tree/4bc7626c90b4fadd3ec7f911aa2fd3ddfbe86c3e/skills/fiscalapi-nomina) | MPL-2.0 | Only if FiscalAPI is the chosen provider; the eight skills reference each other |
+| `fiscalapi-carta-porte` | FiscalAPI | [FiscalAPI/fiscalapi-ai](https://github.com/FiscalAPI/fiscalapi-ai) | [`4bc7626`](https://github.com/FiscalAPI/fiscalapi-ai/tree/4bc7626c90b4fadd3ec7f911aa2fd3ddfbe86c3e/skills/fiscalapi-carta-porte) | MPL-2.0 | Only if FiscalAPI is the chosen provider; the eight skills reference each other |
+| `fiscalapi-comercio-exterior` | FiscalAPI | [FiscalAPI/fiscalapi-ai](https://github.com/FiscalAPI/fiscalapi-ai) | [`4bc7626`](https://github.com/FiscalAPI/fiscalapi-ai/tree/4bc7626c90b4fadd3ec7f911aa2fd3ddfbe86c3e/skills/fiscalapi-comercio-exterior) | MPL-2.0 | Only if FiscalAPI is the chosen provider; the eight skills reference each other |
+| `fiscalapi-ciclo-de-vida` | FiscalAPI | [FiscalAPI/fiscalapi-ai](https://github.com/FiscalAPI/fiscalapi-ai) | [`4bc7626`](https://github.com/FiscalAPI/fiscalapi-ai/tree/4bc7626c90b4fadd3ec7f911aa2fd3ddfbe86c3e/skills/fiscalapi-ciclo-de-vida) | MPL-2.0 | Only if FiscalAPI is the chosen provider; the eight skills reference each other |
+| `fiscalapi-diagnostico` | FiscalAPI | [FiscalAPI/fiscalapi-ai](https://github.com/FiscalAPI/fiscalapi-ai) | [`4bc7626`](https://github.com/FiscalAPI/fiscalapi-ai/tree/4bc7626c90b4fadd3ec7f911aa2fd3ddfbe86c3e/skills/fiscalapi-diagnostico) | MPL-2.0 | Only if FiscalAPI is the chosen provider; the eight skills reference each other |
+
 ## Recommended extras (you install them yourself)
 
 | Name | Author | Source | License | Install |
