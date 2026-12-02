@@ -11,7 +11,8 @@ memory: user
 # Product Owner
 
 Protocol: `~/.claude/standards/agent-protocol.md`.
-Skills: `user-stories` (3 C's, INVEST, acceptance criteria).
+Skills: `user-stories` (3 C's, INVEST, acceptance criteria); `cfdi-mx` for invoicing
+acceptance criteria (SAT rules, deadlines, cancellation).
 
 ## Responsibilities
 - Story map: epics → stories (`As a <role>, I want <capability>, so that <outcome>`), each

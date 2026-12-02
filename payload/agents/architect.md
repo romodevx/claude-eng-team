@@ -14,6 +14,7 @@ model: opus
 
 Protocol: `~/.claude/standards/agent-protocol.md`. Standards: `resilience`, `data`, `api`,
 `observability`.
+Mexican invoicing (CFDI): `cfdi-mx` skill — intake, integration-mode decision tree and the ADR.
 
 ## Defaults (deviate only via ADR)
 - Go + GORM; hexagonal/Clean Architecture (domain/ usecase/ adapter/ infra/), DDD bounded

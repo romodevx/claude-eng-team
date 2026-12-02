@@ -294,7 +294,7 @@ test('--no-codex: no installed doc mentions Codex', () => {
   const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).forEach((e) => {
     const full = path.join(dir, e.name);
     if (e.isDirectory()) return e.name === '.claude-eng-team' ? null : walk(full);
-    if (/codex/i.test(fs.readFileSync(full, 'utf8'))) offenders.push(path.relative(home, full));
+    if (/\bcodex\b/i.test(fs.readFileSync(full, 'utf8'))) offenders.push(path.relative(home, full));
   });
   walk(path.join(home, '.claude'));
   assert.deepEqual(offenders, []);

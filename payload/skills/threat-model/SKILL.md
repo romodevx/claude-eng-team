@@ -14,5 +14,7 @@ description: >
 3. Assets and data classification, actors, entry points; mermaid DFD with trust boundaries.
 4. STRIDE per element: threat → mitigation → verifying test/config.
 5. ASVS level (checklist: `~/.claude/standards/asvs-checklist.md`) — L2 default, L3 payments/health — and chapter mapping.
+   Invoicing (CFDI): add the threats in `cfdi-mx` references/security.md (CSD custody,
+   double stamping, PAC outage or revocation, forged cancellations).
 6. Mitigations become acceptance criteria/tasks in the story (with @product-owner).
 7. Residual risks presented to the owner for explicit acceptance.

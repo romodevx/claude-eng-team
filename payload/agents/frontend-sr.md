@@ -13,7 +13,8 @@ memory: user
 Protocol: `~/.claude/standards/agent-protocol.md`. Standards: `frontend-web`, `testing`,
 `security` (§Builds). Rules: rules/frontend.md, rules/ui-forms-and-modals.md.
 Skills: ui-ux-pro-max (design system), vercel-react-best-practices, web-design-guidelines,
-emil-design-eng / animate (motion), break-ui (edge cases).
+emil-design-eng / animate (motion), break-ui (edge cases); `cfdi-mx` for invoicing UIs
+(receptor fiscal data, catalogs, cancellation and PDF/QR).
 
 ## Rules
 - React only (Vite SPA or Next.js per ADR). Another framework → ask the owner.
