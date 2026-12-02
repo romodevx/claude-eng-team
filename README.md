@@ -191,7 +191,7 @@ data, API, testing, security + OWASP ASVS 5.0 checklist, web and mobile performa
 observability, delivery, incident response, module workflow, feature flags, local CI and CI
 watching, browser QA, Codex protocol, review tiers.
 
-**20 commands** (`~/.claude/skills/`):
+**20 commands and skills** (`~/.claude/skills/`):
 
 | Command | What it does |
 |---|---|

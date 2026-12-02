@@ -192,7 +192,7 @@ resiliencia, datos, APIs, pruebas, seguridad + checklist OWASP ASVS 5.0, presupu
 rendimiento web y móvil, observabilidad, entrega, respuesta a incidentes, flujo de módulos,
 feature flags, CI local y monitoreo de CI, QA en navegador, protocolo de Codex y niveles de revisión.
 
-**20 comandos** (`~/.claude/skills/`):
+**20 comandos y skills** (`~/.claude/skills/`):
 
 | Comando | Qué hace |
 |---|---|

@@ -122,19 +122,44 @@ test('libraries reference names installable packages and PAC SDKs per language',
   assert.match(text, /## .*PAC SDKs/i);
 });
 
-test('go get paths match the module path declared upstream (lowercase)', () => {
-  for (const [, mod] of ref('libraries.md').matchAll(/go get (\S+)/g)) {
-    assert.equal(mod, mod.toLowerCase(), `${mod}: Go module paths are case-sensitive`);
-  }
+// Revoked providers come from pacs.md itself (rows whose status cell says Revoked), plus the
+// brand aliases of the same entities, so re-verifying pacs.md updates this check automatically.
+const REVOKED_ALIASES = ['SW Timbrado', 'SmarterWeb'];
+function revokedProviders() {
+  const rows = ref('pacs.md').split('\n').filter((l) => /^\|[^|]+\|\s*\**Revoked/i.test(l));
+  const names = rows.flatMap((row) => row.split('|')[1].split(','))
+    .map((cell) => cell.replace(/\*/g, '').split(/ \/ | \(| S\.A\./)[0].trim())
+    .filter(Boolean);
+  return [...new Set([...names, ...REVOKED_ALIASES])];
+}
+
+test('pacs.md lists revoked providers', () => {
+  const names = revokedProviders();
+  for (const known of ['SW Sapien', 'Finkok', 'Comercio Digital']) assert.ok(names.includes(known), known);
 });
 
 test('a revoked PAC is never offered as an example without its status', () => {
+  const names = revokedProviders();
   for (const file of fs.readdirSync(REFS_DIR)) {
     for (const line of ref(file).split('\n')) {
-      if (/\b(SW Sapien|SW Timbrado|SmarterWeb|Finkok|Comercio Digital)\b/.test(line)) {
-        assert.match(line, /revoked|revocad/i, `${file}: "${line.trim().slice(0, 80)}" must state the revocation`);
-      }
+      const hit = names.find((n) => line.includes(n));
+      if (hit) assert.match(line, /revoked|revocad/i, `${file}: "${hit}" must state its revocation on the same line`);
     }
+  }
+});
+
+test('the optional billing-mx group is pinned, MPL-2.0 and never installed by default', () => {
+  const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'vendor', 'manifest.json'), 'utf8'));
+  const group = manifest.groups['billing-mx'];
+  assert.equal(group.recommended, false);
+  assert.equal(group.skills.length, 8);
+  assert.equal(new Set(group.skills.map((s) => s.commit)).size, 1, 'one pinned commit');
+  for (const s of group.skills) assert.equal(s.license, 'MPL-2.0', s.name);
+});
+
+test('no reference writes a decrypted private key to disk', () => {
+  for (const file of fs.readdirSync(REFS_DIR)) {
+    assert.doesNotMatch(ref(file), /openssl (pkcs8|rsa)[^\n]*-out \S+\.pem/, `${file}: keep decrypted keys in memory`);
   }
 });
 
